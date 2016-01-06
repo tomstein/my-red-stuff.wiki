@@ -1,25 +1,31 @@
 Red Programming Language
 
 * Main
-    * [Red Homepage red-lang.org](http://www.red-lang.org/)
+    * [Official website: red-lang.org](http://www.red-lang.org/)
     * [Downloads](http://www.red-lang.org/p/download.html)
     * [Red@GitHub](https://github.com/red/red)
     * [Red Roadmap](http://www.red-lang.org/p/roadmap.html)
     * [Red Tasks@Trello](https://trello.com/b/FlQ6pzdB/red-tasks-overview)
+
 * Blogs
-    * [Red Programming Language](http://www.red-lang.org/) by Nenad Rakocevic
+    * [Red Programming Language](http://www.red-lang.org/) by Nenad Rakocevic from 02/2011-now
     * [Red](http://red.reb4.me/) by Nenad Rakocevic from 02/2011-01/2014
+
 * Social Media
     * [Red@Gitter](https://gitter.im/red/red)
         * [Gitter Room Index](https://github.com/red/red/wiki/Gitter-Room-Index) 
     * [Red@Twitter](https://twitter.com/red_lang)
     * [Red@Google Groups](https://groups.google.com/forum/?hl=en#!forum/red-lang)
     * [Red and Rebol@Stackoverflow](https://chat.stackoverflow.com/rooms/291/rebol-and-red)
+
 * FAQ
     * [Answers to community questions](http://www.red-lang.org/2015/12/answers-to-community-questions.html) by Nenad Rakocevic (12/19/2015)
+
 * Documentation
+    * [Red@Wikipedia](https://en.wikipedia.org/wiki/Red_%28programming_language%29) in english
     * [Red/System Language Specification](http://static.red-lang.org/red-system-specs-light.html) by Nenad Rakocevic
     * [RedProgramming.com](http://redprogramming.com/) by Nick Antonaccio
+
 * Programming Examples
     * [Red by Example](http://www.red-by-example.org/)
     * [Xiangqi: Chinese chess programmed in Red](https://github.com/iArnold/Xiangqi)
