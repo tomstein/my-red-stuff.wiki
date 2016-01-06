@@ -1,7 +1,7 @@
 Red Programming Language
 
 * Main
-    * [Homepage](http://www.red-lang.org/)
+    * [Red Homepage red-lang.org](http://www.red-lang.org/)
     * [Downloads](http://www.red-lang.org/p/download.html)
     * [Red@GitHub](https://github.com/red/red)
     * [Red Roadmap](http://www.red-lang.org/p/roadmap.html)
