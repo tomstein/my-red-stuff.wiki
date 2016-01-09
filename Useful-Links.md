@@ -28,4 +28,9 @@ Red Programming Language
 
 * Programming Examples
     * [Red by Example](http://www.red-by-example.org/)
+    * [Learning Red](http://www.learningred.com) by  Joshua Shireman
     * [Xiangqi: Chinese chess programmed in Red](https://github.com/iArnold/Xiangqi)
+
+* Other People 
+    * [iArnold](https://github.com/iArnold)
+    * [meijeru](https://github.com/meijeru) [](https://gist.github.com/meijeru)
