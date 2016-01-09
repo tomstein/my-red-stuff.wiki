@@ -42,6 +42,3 @@ Red Programming Language
     * [kealist](https://github.com/kealist)
     * [iArnold](https://github.com/iArnold)
     * [IngoHohmann](https://github.com/IngoHohmann)
-
-
-    * [meijeru](https://github.com/meijeru) [](https://gist.github.com/meijeru)
