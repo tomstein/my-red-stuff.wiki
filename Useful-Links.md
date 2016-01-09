@@ -31,6 +31,17 @@ Red Programming Language
     * [Learning Red](http://www.learningred.com) by  Joshua Shireman
     * [Xiangqi: Chinese chess programmed in Red](https://github.com/iArnold/Xiangqi)
 
-* Other People 
+* Important Red Contributors 
+    * [dockimbel](https://github.com/dockimbel)
+    * [PeterWAWood](https://github.com/PeterWAWood)
+    * [qtxie](https://github.com/qtxie)
+    * [earl](https://github.com/earl)
+    * [Oldes](https://github.com/Oldes)
+    * [rmn64k](https://github.com/rmn64k)
+    * [geggirwin](https://github.com/greggirwin)
+    * [kealist](https://github.com/kealist)
     * [iArnold](https://github.com/iArnold)
+    * [IngoHohmann](https://github.com/IngoHohmann)
+
+
     * [meijeru](https://github.com/meijeru) [](https://gist.github.com/meijeru)
