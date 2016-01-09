@@ -31,14 +31,28 @@ Red Programming Language
     * [Learning Red](http://www.learningred.com) by  Joshua Shireman
     * [Xiangqi: Chinese chess programmed in Red](https://github.com/iArnold/Xiangqi)
 
-* Important Red Contributors 
-    * [dockimbel](https://github.com/dockimbel)
-    * [PeterWAWood](https://github.com/PeterWAWood)
-    * [qtxie](https://github.com/qtxie)
-    * [earl](https://github.com/earl)
-    * [Oldes](https://github.com/Oldes)
-    * [rmn64k](https://github.com/rmn64k)
-    * [geggirwin](https://github.com/greggirwin)
-    * [kealist](https://github.com/kealist)
-    * [iArnold](https://github.com/iArnold)
-    * [IngoHohmann](https://github.com/IngoHohmann)
+* GitHub  
+    * Red Contributors: 
+      [dockimbel](https://github.com/dockimbel) 
+      [PeterWAWood](https://github.com/PeterWAWood)
+      [qtxie](https://github.com/qtxie) 
+      [earl](https://github.com/earl)
+      [Oldes](https://github.com/Oldes) 
+      [rmn64k](https://github.com/rmn64k)
+      [geggirwin](https://github.com/greggirwin) 
+      [kealist](https://github.com/kealist)
+      [iArnold](https://github.com/iArnold) 
+      [IngoHohmann](https://github.com/IngoHohmann)
+* GitHubGist
+     * [List of all gists in Red](https://gist.github.com/search?utf8=%E2%9C%93&q=language%3Ared&ref=searchresults)
+     * Some Authors: 
+       [dockimbel](https://gist.github.com/dockimbel)
+       [iArnold](https://gist.github.com/iArnold)
+       [meijeru](https://gist.github.com/meijeru)
+       [qtxie](https://gist.github.com/qtxie)
+       [Oldes](https://gist.github.com/Oldes)
+       [kealist](https://gist.github.com/kealist)
+       [WayneCui](https://gist.github.com/WayneCui)
+       [rebolek](https://gist.github.com/rebolek)
+       [JacobGood1](https://gist.github.com/JacobGood1)
+       [Skrylar](https://gist.github.com/Skrylar)
